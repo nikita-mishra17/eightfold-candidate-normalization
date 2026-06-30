@@ -1,0 +1,8 @@
+pandas
+pdfplumber
+phonenumbers
+python-dateutil
+rapidfuzz
+pydantic
+typer
+pytest

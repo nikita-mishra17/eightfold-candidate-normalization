@@ -1,0 +1,12 @@
+{
+  "fields": [
+    "candidate_id",
+    "full_name",
+    "emails",
+    "phones",
+    "location",
+    "skills"
+  ],
+  "include_confidence": true,
+  "include_provenance": true
+}

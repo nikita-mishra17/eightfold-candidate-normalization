@@ -1,0 +1,8 @@
+{
+  "fields": [
+    "full_name",
+    "skills"
+  ],
+  "include_confidence": false,
+  "include_provenance": false
+}
